@@ -5,20 +5,20 @@
 class Smith < Formula
   desc "A language-agnostic build and orchestration tool for monorepos"
   homepage "https://github.com/cliwright/smith"
-  version "0.3.0"
+  version "0.3.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cliwright/smith/releases/download/v0.3.0/smith_Darwin_x86_64.tar.gz"
-      sha256 "009cbc496e036ac6725b7c369dac09293b61cfc26add119239a8879c7ab52b4a"
+      url "https://github.com/cliwright/smith/releases/download/v0.3.1/smith_Darwin_x86_64.tar.gz"
+      sha256 "48d0b10878038251b246e6e87e66e50718eb57f0ac13ca3a81032d562ef8d3dc"
 
       define_method(:install) do
         bin.install "smith"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cliwright/smith/releases/download/v0.3.0/smith_Darwin_arm64.tar.gz"
-      sha256 "f042d525e234297927bd1588a45cfa7da19fcafed1112e9fc76b1f3aac0eb74c"
+      url "https://github.com/cliwright/smith/releases/download/v0.3.1/smith_Darwin_arm64.tar.gz"
+      sha256 "0a55c92302d33a0a4b1bf394275d6800994d4d86c75c7165ad996587e94d2d74"
 
       define_method(:install) do
         bin.install "smith"
@@ -28,15 +28,15 @@ class Smith < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cliwright/smith/releases/download/v0.3.0/smith_Linux_x86_64.tar.gz"
-      sha256 "d3f4e7a075dab23b8b79400f701fd5539058fe95efa5c9b6849dce1dca80e139"
+      url "https://github.com/cliwright/smith/releases/download/v0.3.1/smith_Linux_x86_64.tar.gz"
+      sha256 "0068d1039179dcf80ff1ef392e1902cb28626e833d8db74d2cedcb3212216ce3"
       define_method(:install) do
         bin.install "smith"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cliwright/smith/releases/download/v0.3.0/smith_Linux_arm64.tar.gz"
-      sha256 "ce5a31efe2fe0a7d943ea0d2e314edfb60b8fdbf859830685e58a6a436c6d2fc"
+      url "https://github.com/cliwright/smith/releases/download/v0.3.1/smith_Linux_arm64.tar.gz"
+      sha256 "c58b8862f965d83856235e72b70ee31ae8a2206a30fad6e0a57236b96f7cebb4"
       define_method(:install) do
         bin.install "smith"
       end
